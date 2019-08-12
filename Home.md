@@ -1,6 +1,6 @@
 Welcome to the Basic-Assignments-on-OOPs wiki!
 
-#include <iostream>
+`#include <iostream>
 
 using namespace std;
 
@@ -82,7 +82,7 @@ class employee
 private:
 	int number;
 	int rank;
-	int salary;
+	int salary;`
 
 public:
 	employee()
